@@ -56,7 +56,7 @@ All the messages received by the kiosk have an **action** and can have some addi
 {
     "action": "kioskLog",
     "type": "info",
-    "message": "Received message from AM"
+    "message": "Application launched"
 }
 {
     "action": "presence",
@@ -98,7 +98,7 @@ All the messages received by the kiosk have an **action** and can have some addi
 {
     "action": "kioskLog",
     "type": "info",
-    "message": "Received message from AM"
+    "message": "Application launched"
 }
 ```
 ### Progress Notification

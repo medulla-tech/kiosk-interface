@@ -48,9 +48,6 @@ class EventController(object):
                 pass
             
         self.app.row_message = message
-        self.app.logger(
-            "info", self.app.translate("Server", "Received message from AM")
-        )
 
         try:
             self.app.message = json.loads(message)
