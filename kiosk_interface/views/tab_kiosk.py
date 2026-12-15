@@ -41,7 +41,6 @@ class TabKiosk(QWidget):
         super().__init__()
         self.app = app
         self.app.kiosk = kiosk
-        self.app.logger("info", "Kiosk main view initialization")
 
         self.app.notifier.server_status_changed.connect(self.status_changed)
         self.resize(self.app.parameters.width, self.app.parameters.height)

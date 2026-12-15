@@ -115,7 +115,7 @@ class CustomPackageWidget(QWidget):
 
             # Version: fixed-width column so it lines up across all rows.
             self.version.setObjectName("pkgVersion")
-            self.version.setFixedWidth(64)
+            self.version.setFixedWidth(110)
             self.version.setAlignment(
                 Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter
             )
